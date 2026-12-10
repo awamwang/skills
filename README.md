@@ -8,12 +8,6 @@
 
 ## 技能目录
 
-### 运维部署
-
-| 技能 | 简介 |
-|------|------|
-| [ssh-deploy-skill](https://github.com/awam-skills/ssh-deploy-skill) | 通用 SSH 远程部署工具；多服务器管理、批量执行、文件传输，以及 Docker / MySQL / Nginx 等安装模板，并针对国内镜像做了优化 |
-
 ### 数据迁移
 
 | 技能 | 简介 |
