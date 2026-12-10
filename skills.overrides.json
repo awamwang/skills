@@ -71,10 +71,6 @@
       "category": "productivity",
       "description": "OpenClaw 技能，连接 Quicker 自动化工具；支持读取动作库、自然语言匹配并执行动作"
     },
-    "awam-skills/ssh-deploy-skill": {
-      "category": "ops",
-      "description": "通用 SSH 远程部署工具；多服务器管理、批量执行、文件传输，以及 Docker / MySQL / Nginx 等安装模板，并针对国内镜像做了优化"
-    },
     "awam-skills/wiz-migration": {
       "category": "migration",
       "description": "为知笔记数据迁移技能；引导导出、附件迁移、HTML 转 Markdown，并自动修复附件路径"
@@ -105,6 +101,7 @@
     }
   },
   "exclude": [
-    "awamwang/skills"
+    "awamwang/skills",
+    "awam-skills/ssh-deploy-skill"
   ]
 }
